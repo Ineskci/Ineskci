@@ -1,10 +1,9 @@
 # Hi, I'm Inès 👋
-
 ### From structured kitchens to structured code.
 
-I'm a Franco-Brazilian developer in training at **[Le Wagon São Paulo](https://www.lewagon.com/)** (AI Software Development, Batch #2203), transitioning from 7+ years of international operations management into tech.
+I'm a Franco-Brazilian **Frontend Developer** based in São Paulo, recently graduated from **[Le Wagon São Paulo](https://www.lewagon.com/)** (AI Software Development, Batch #2203).
 
-I build things that solve real problems — starting with my own.
+7+ years building and running complex operations across 4 countries — now I build products that solve real problems.
 
 ---
 
@@ -14,12 +13,6 @@ I build things that solve real problems — starting with my own.
 
 **The problem:** After bootcamp, most graduates don't know how to position themselves in the job market.  
 **The solution:** A web app that guides them through profile optimization, job matching, and interview simulation.
-
-```
-Stack: Ruby on Rails · PostgreSQL · JavaScript · HTML/CSS · Heroku · Figma
-```
-
-🔗 *Deploy in progress — link coming soon*
 
 ---
 
@@ -44,6 +37,7 @@ Stack: Ruby on Rails · PostgreSQL · JavaScript · HTML/CSS · Heroku · Figma
 
 **Currently learning**
 
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-B85C38?style=flat&logoColor=white)
 
@@ -74,8 +68,8 @@ I bring the same rigor, user empathy, and problem-solving mindset to every line 
 
 ## 🎯 What I'm building toward
 
-**Short term:** Junior Product Manager or Technical PM role — remote, France or Brazil  
-**Long term:** Bridge between product strategy and engineering teams
+**Short term:** Frontend Developer Junior role — remote, Brazil or France  
+**Long term:** Senior developer who ships products that actually change how people work
 
 > *"The best products are built by people who understand both the user and the system."*
 
@@ -88,4 +82,4 @@ I bring the same rigor, user empathy, and problem-solving mindset to every line 
 
 ---
 
-*Currently: Week 6/10 at Le Wagon SP · Building in public · Open to work from April 2026*
+*Frontend Developer Junior · São Paulo · Available immediately · Open to remote*
